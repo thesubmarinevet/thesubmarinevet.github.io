@@ -67,7 +67,7 @@ ICONS = {
  "info": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>',
 }
 
-NAV = [("Home", "/"), ("Features", "/command-center/"), ("Automation", "/automation/"), ("Pricing", "/pricing/"), ("About", "/about/"), ("Support", "/support/")]
+NAV = [("Home", "/"), ("Features", "/command-center/"), ("Pricing", "/pricing/"), ("About", "/about/"), ("Support", "/support/")]
 
 DISCLAIMER = ("Silent Service Trading is a software tool, not financial advice. Futures trading involves substantial risk of loss and is not "
               "suitable for every investor. You are responsible for every order placed on your accounts and for following your broker's and "
@@ -137,7 +137,6 @@ FOOTER = f"""<footer class="site-footer">
         <h2>Product</h2>
         <ul>
           <li><a href="/command-center/">Features</a></li>
-          <li><a href="/automation/">Automation</a></li>
           <li><a href="/command-center/#requirements">Requirements</a></li>
           <li><a href="/pricing/">Pricing</a></li>
         </ul>
@@ -516,7 +515,7 @@ pricing = f"""<section class="page-hero">
   <div class="wrap">
     <p class="eyebrow">Pricing</p>
     <h1>Launch pricing.</h1>
-    <p class="lead">SST, the trading workspace, in three plans — and NYOpen, the automated New York open strategy. Launch prices are offered through December&nbsp;31, 2026.</p>
+    <p class="lead">SST, the trading workspace, in three plans. Launch prices are offered through December&nbsp;31, 2026.</p>
   </div>
 </section>
 
@@ -571,40 +570,11 @@ pricing = f"""<section class="page-hero">
         <p class="price-note">Limited to the first 25 buyers.</p>
         <ul class="checks">
           <li>Every future SST upgrade</li>
-          <li>Every automated strategy we release, including NYOpen</li>
+          <li>Every automated strategy we release</li>
           <li>Every playbook we release</li>
           <li>Up to 2 machines</li>
         </ul>
         <a class="btn btn-primary btn-block" data-plan="lifetime" href="https://buy.stripe.com/4gM7sKdihbwt33ca7AgnK05" target="_blank" rel="noopener">Claim a lifetime seat</a>
-      </div>
-    </div>
-
-    <div class="price-group-head" id="nyopen">
-      <p class="eyebrow">Automated strategy</p>
-      <h2>NYOpen.</h2>
-      <p class="muted">The New York open breakout for ES and NQ, running in NinjaTrader&nbsp;8 on your PC. Works on its own — SST not required. <a href="/automation/">See how it trades and the backtests</a></p>
-    </div>
-
-    <div class="plans plans-solo">
-      <div class="plan featured">
-        <span class="plan-flag badge badge-available">Available now</span>
-        <h2>NYOpen</h2>
-        <p class="plan-sub">One automated strategy. Cancel anytime.</p>
-        <p class="price">$39.99<small>/ month</small></p>
-        <p class="price-note">Included free with SST Lifetime.</p>
-        <ul class="checks">
-          <li>SilentService - NYOpen for NinjaTrader&nbsp;8</li>
-          <li>ES, NQ, MES and MNQ</li>
-          <li>Fixed stop and target, one trade a day, flat by 3:55&nbsp;PM ET</li>
-          <li>Updates while subscribed</li>
-        </ul>
-        <a class="btn btn-primary btn-block" data-plan="nyopen" href="https://buy.stripe.com/fZuaEW4LL8kh33c1B4gnK06" target="_blank" rel="noopener">Get NYOpen</a>
-      </div>
-      <div class="plan-aside">
-        <h3>Already on SST Lifetime?</h3>
-        <p class="muted">NYOpen is yours. Install it and leave its License Key setting empty — it uses your SST key. <a href="/support/#nyopen">Setup steps</a></p>
-        <h3>Automated trading carries real risk.</h3>
-        <p class="muted">Backtests are hypothetical. Run it on a simulation account first, and check your prop firm's rules on automated trading.</p>
       </div>
     </div>
 
@@ -629,7 +599,7 @@ pricing = f"""<section class="page-hero">
         <tbody>
           <tr><th scope="row">SST</th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
           <tr><th scope="row">SST updates</th><td>While subscribed</td><td>While subscribed</td><td class="yes">Forever</td></tr>
-          <tr><th scope="row">Automated strategies (<a href="/automation/">NYOpen</a>)</th><td>$39.99 / month each</td><td>$39.99 / month each</td><td class="yes">Included</td></tr>
+          <tr><th scope="row">Future automated strategies</th><td>Sold separately</td><td>Sold separately</td><td class="yes">Included</td></tr>
           <tr><th scope="row">Future playbooks</th><td>Sold separately</td><td>Sold separately</td><td class="yes">Included</td></tr>
           <tr><th scope="row">Machines per license</th><td>1</td><td>1</td><td>2</td></tr>
           <tr><th scope="row">Billing</th><td>$49 monthly</td><td>$500 yearly</td><td>$1,999 once</td></tr>
@@ -654,7 +624,7 @@ pricing = f"""<section class="page-hero">
 </section>"""
 
 page("/pricing/", "Pricing — SST for NinjaTrader 8 | Silent Service Trading",
-     "Launch pricing for Silent Service Trading (SST): $49 monthly, $500 yearly, or a $1,999 lifetime license (first 25 buyers). NYOpen automated strategy: $39.99 a month.",
+     "Launch pricing for Silent Service Trading (SST): $49 monthly, $500 yearly, or a $1,999 lifetime license (first 25 buyers).",
      "/pricing/", pricing)
 
 # ------------------------------------------------------------------ AUTOMATION
@@ -809,9 +779,9 @@ automation = f"""<section class="page-hero">
   </div>
 </section>"""
 
-page("/automation/", "Automation — NYOpen strategy for NinjaTrader 8 | Silent Service Trading",
-     "SilentService NYOpen: an automated New York open breakout strategy for ES and NQ on NinjaTrader 8, with 2026 backtests. $39.99 a month, included with Lifetime.",
-     "/automation/", automation)
+page("/automation/", "Silent Service Trading", "Silent Service Trading (SST) for NinjaTrader 8.", "",
+     '<section class="page-hero"><div class="wrap"><p class="lead">This page has moved. <a href="/">Go to the home page</a>.</p></div></section>',
+     noindex=True, extra='<meta http-equiv="refresh" content="0; url=/">')
 
 
 
